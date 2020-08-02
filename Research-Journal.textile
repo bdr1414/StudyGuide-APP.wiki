@@ -23,4 +23,21 @@ Never begin your learning project with drilling, start with direct practice to i
 **Judgment of learning:** when we're able to process or understand a concept without difficulty, we judge that we've learned that concept. Reading back over something we've already learned creates the impression that we've grasped this new information. that's why we gravitate towards passive review strategies, they confirm our perception that we're learning successfully.
 
 **Tips for recall-focused sessions:** flash cards, free recall, pose questions when note taking that will force you to recall, recall-based practice ( set a task that will test everything you've learned, combing the context of learning with the target environment )
-______________________________________________________________________________________________
+
+**Outcome Feedback:** this feedback confirm whether or not you've reached the desired outcome
+( e.g giving a public talk and the audience applauds at the ends )
+**Informational feedback:** this feedback gives you some facts about what you're doing, whether it's right or wrong but not necessarily related to an outcome 
+( e.g people starting to walk out in the middle of your public talk )
+**Corrective feedback:** this feedback tells you what you're doing wrong and how to fix it
+( e.g having a professional speechwriter in the audience who gives you notes on your performance )
+ **Meta-Feedback:** this is a feedback about how well your learning methods are working
+( e.g timing how long it takes to correctly complete a math problem, if the learning rate isn't trending upward try revisiting your learning method to see how you can improve your learning rate )
+
+it's possible to progress to complex concepts when you only have a vague understanding of foundational concepts, but it's impossible to become an intuitive expert until you know the foundational concepts of your field inside-out
+
+Resist taking shortcuts in your learning; if there are two ways to arrive at a solution, choose the longer, more involved one
+**Struggle timer:** Force yourself to sit with every challenge or obstacle for at least 10 minutes before you look for a simpler solution
+
+**Copy then Create:** emulate someone else's work, then use this as a stepping-stone towards testing your own ideas
+**Imposing constraints: limiting your creativity can sometimes help it blossom, that's because working within strict limits can help you shake off your working habits and force you to try something new
+_____________________________________________________________________________________________________________
