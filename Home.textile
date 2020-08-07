@@ -1,0 +1,22 @@
+Welcome to the **StudyGuide-APP**
+
+The **StudyGuide-App** is an app that aims to assist students with their studying strategy, the app is more directed to college students or self-learning centered students, the core idea of the app is very simple:
+
+**to equip the student with the necessary knowledge and mental tools required to create or negotiate a studying strategy that allows them to learn or study at their optimal efficiency**
+
+the app has 4 main sections (currently):
+
+**Section 1:** The assessment screen, there'll be two versions of this test one is long the other is short, the user well be required to do the short version first. The test is a mesh creation of a personality test and an aptitude test, The aim of this test is to create a general idea of the student's preferences and aptitudes
+
+**Section 2:** The stats & the recommended studying strategy, here will be the results of the test where show the student what their preferences are & what their aptitudes are and the recommended strategy that revolves around their strengths and weakness 
+
+**Section 3:** the knowledge section
+**3.1** is the Map of Learning, this map contains all the knowledge and core ideas about how we learn and it's essentially all the resources that we've used to develop the assessment test but organized so that the student can consume the most relevant information first ( based on the results of the long version of the test ) the student doesn't necessarily needs to know everything about Meta-Learning, but based on their results of the long version of the test, we'll recommend the most useful and important ideas that they need to focus on first, cause you can't consume all of it all at once
+
+**3.2** is the tree of knowledge, this tree will be built by the community using this app. the idea behind it is simple, the community will create a tree of the different materials that we usually study and it's associated topics, then under each topic the community can list some resources that they find to be useful for learning that topic, the resources can be rated so that the highly rated resources are the first to recommend, these resources can be links or recommended textbooks or anything that specifically relate to that topic
+
+( E.g take a material like Physics, Physics is the major section, usually it branches into classical or quantum physics, quantum then can branch into nuclear physics or theoretical physics, and you can have some sections that cross between different major sections like **Material Science** which takes elements of both physics and chemistry )
+
+**Section 4:** is a matchmaking system similar to what you'd find in video games but for studying (currently still have no idea how to implement this) the core idea behind this feature is to help the student find other students who are available for studying **In-Real-Time** and what topics are they studying in the moment, the student can join existing sessions or create a new session based on what topic is being studied
+
+when the student is able to recognize the different strategies available for studying and have access to highly recommended resources + having a way to reach other students, then they can negotiate or create a bigger studying strategy that revolves around the strengths and weakness of the group & the first test will help make that process a little bit easy
