@@ -69,7 +69,7 @@ The advantage of adding variation to your training is that it better prepares yo
 
 **Perceptual learning**, which develops perceptual intuition, is all about making sound "snap judgments". It's about developing the ability to successfully respond to our environment, seeking out only the most important signals and ignoring the rest
 
-these snap decisions make you "Feel" the right answer, and eventually you become an expert at intuitively identifying the best responses 
+these snap decisions make you **"Feel"** the right answer, and eventually you become an expert at intuitively identifying the best responses 
 
 To optimize you studies, you need to have a **good understanding of how your brain works**, how it processes and stores information. Using this knowledge, you can devise more effective routines based on what you're studying and how you need to use the information you've learned.
 
