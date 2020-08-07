@@ -1,6 +1,6 @@
-Welcome to the **StudyGuide-APP**
+**Welcome to the StudyGuide-APP**
 
-The **StudyGuide-App** is an app that aims to assist students with their studying strategy, the app is more directed to college students or self-learning centered students, the core idea of the app is very simple:
+The StudyGuide-App is an app that aims to assist students with their studying strategy, the app is more directed to college students or self-learning centered students, the core idea of the app is very simple:
 
 **to equip the student with the necessary knowledge and mental tools required to create or negotiate a studying strategy that allows them to learn or study at their optimal efficiency**
 
